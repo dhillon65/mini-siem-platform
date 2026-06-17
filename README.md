@@ -119,25 +119,6 @@ python -m unittest tests/test_correlation.py
 
 ---
 
-## Screenshots
-
-### Dashboard
-
-Add screenshot here:
-
-```text
-screenshots/dashboard.png
-```
-
-### Alerts
-
-Add screenshot here:
-
-```text
-screenshots/alerts.png
-```
-
----
 
 ## Future Enhancements
 
